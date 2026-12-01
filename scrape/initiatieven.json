@@ -1,0 +1,98 @@
+[
+ {
+  "name": "ZoOost",
+  "kern": "Nijmegen-Oost",
+  "gem": "Nijmegen",
+  "partner": "DEEL",
+  "status": "Actief",
+  "autos": "5 auto's",
+  "lat": 51.83451,
+  "lng": 5.87938,
+  "approx": true,
+  "url": "https://www.zooost.nl/"
+ },
+ {
+  "name": "GoWest",
+  "kern": "Nijmegen-West",
+  "gem": "Nijmegen",
+  "partner": "DEEL",
+  "status": "Proefperiode",
+  "autos": "9 auto's",
+  "lat": 51.84321,
+  "lng": 5.82607,
+  "approx": true,
+  "url": "https://wijzijndeel.nl/buurtcooperatie/nijmegen-west/"
+ },
+ {
+  "name": "Nijmegen Noord DEELt",
+  "kern": "Hof van Holland",
+  "gem": "Nijmegen",
+  "partner": "DEEL",
+  "status": "In oprichting",
+  "autos": "nog geen auto's",
+  "lat": 51.86446,
+  "lng": 5.86205,
+  "approx": true,
+  "url": "https://wijzijndeel.nl/buurtcooperatie/nijmegen-noord/"
+ },
+ {
+  "name": "Heilig Landstichting",
+  "kern": "Heilig Landstichting",
+  "gem": "Berg en Dal",
+  "partner": "DEEL",
+  "status": "In oprichting",
+  "autos": "nog geen auto's",
+  "lat": 51.81284,
+  "lng": 5.89441,
+  "approx": true,
+  "url": "https://wijzijndeel.nl/buurtcooperatie/heilig-landstichting/"
+ },
+ {
+  "name": "DEELauto Duurzaam Paasberg",
+  "kern": "De Paasberg",
+  "gem": "Arnhem",
+  "partner": "DEEL",
+  "status": "Actief",
+  "autos": "4 auto's",
+  "lat": 51.99623,
+  "lng": 5.9486,
+  "approx": false,
+  "url": "https://duurzaampaasberg.nl/autodelen_pagina/"
+ },
+ {
+  "name": "Deelauto Ellecom",
+  "kern": "Ellecom",
+  "gem": "Rheden",
+  "partner": "Energiecoöperatie + OnzeAuto",
+  "status": "Actief",
+  "autos": "2 auto's",
+  "lat": 52.03082,
+  "lng": 6.08288,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/ellecom"
+ },
+ {
+  "name": "Deelauto Elst",
+  "kern": "Elst (Brienenshof)",
+  "gem": "Overbetuwe",
+  "partner": "OnzeAuto",
+  "status": "In oprichting",
+  "autos": "1 auto",
+  "lat": 51.92115,
+  "lng": 5.84185,
+  "approx": true,
+  "url": "https://www.onzeauto.com/community/elst"
+ },
+ {
+  "name": "Drielauto",
+  "kern": "Driel (Polenplein)",
+  "gem": "Overbetuwe",
+  "partner": "Samen Driel",
+  "status": "Actief",
+  "autos": "1 auto",
+  "lat": 51.96081,
+  "lng": 5.8138,
+  "approx": false,
+  "url": "https://www.samendriel.nl/deelauto-driel/"
+ }
+]
