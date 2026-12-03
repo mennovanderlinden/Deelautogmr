@@ -78,9 +78,9 @@
   "partner": "OnzeAuto",
   "status": "In oprichting",
   "autos": "1 auto",
-  "lat": 51.92115,
-  "lng": 5.84185,
-  "approx": true,
+  "lat": 51.918794,
+  "lng": 5.850171,
+  "approx": false,
   "url": "https://www.onzeauto.com/community/elst"
  },
  {
@@ -94,5 +94,65 @@
   "lng": 5.8138,
   "approx": false,
   "url": "https://www.samendriel.nl/deelauto-driel/"
+ },
+ {
+  "name": "Boterfabriek Batava",
+  "kern": "Waterkwartier (wooncomplex)",
+  "gem": "Nijmegen",
+  "partner": "OnzeAuto",
+  "status": "Actief",
+  "autos": "elektrische deelauto's, voor bewoners",
+  "lat": 51.848655,
+  "lng": 5.850232,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/boterfabriek-batava"
+ },
+ {
+  "name": "Deelauto Waterkwartier",
+  "kern": "Waterkwartier",
+  "gem": "Nijmegen",
+  "partner": "OnzeAuto",
+  "status": "Actief",
+  "autos": "rijdt met de auto's van Boterfabriek Batava",
+  "lat": 51.848021,
+  "lng": 5.845241,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/waterkwartier"
+ },
+ {
+  "name": "Kops Kwartier",
+  "kern": "Kops Kwartier (wooncomplex)",
+  "gem": "Nijmegen",
+  "partner": "OnzeAuto",
+  "status": "Actief",
+  "autos": "elektrische deelauto's, ook voor omwonenden",
+  "lat": 51.837601,
+  "lng": 5.893772,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/kops-kwartier"
+ },
+ {
+  "name": "Deelauto Doorwerth",
+  "kern": "Doorwerth",
+  "gem": "Renkum",
+  "partner": "OnzeAuto",
+  "status": "Actief",
+  "autos": "elektrische deelauto's",
+  "lat": 51.979365,
+  "lng": 5.796349,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/doorwerth"
+ },
+ {
+  "name": "Deelauto Renkum",
+  "kern": "Renkum",
+  "gem": "Renkum",
+  "partner": "OnzeAuto",
+  "status": "Actief",
+  "autos": "elektrische deelauto's",
+  "lat": 51.9898,
+  "lng": 5.740013,
+  "approx": false,
+  "url": "https://www.onzeauto.com/community/renkum"
  }
 ]
